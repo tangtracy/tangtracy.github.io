@@ -518,14 +518,14 @@ img {
   transform: none;
 }
 
-/* School icons */
+/* School and workplace icons */
 .tl-item h3 {
   display: flex;
   align-items: center;
   gap: 14px;
 }
 
-.school-icon {
+.org-icon {
   flex-shrink: 0;
   width: 52px;
   height: 52px;
@@ -536,15 +536,15 @@ img {
   image-rendering: pixelated;
 }
 
-.tl-item:has(.school-icon)::before {
+.tl-item:has(.org-icon)::before {
   top: 20px;
 }
 
-.tl-item:has(.school-icon) .tl-head {
+.tl-item:has(.org-icon) .tl-head {
   align-items: center;
 }
 
-.tl-item:has(.school-icon) .team {
+.tl-item:has(.org-icon) .team {
   padding-left: 66px;
 }
 
@@ -878,7 +878,7 @@ body.rainbow .stars {
     grid-row: span 1;
   }
 
-  .school-icon {
+  .org-icon {
     width: 32px;
     height: 32px;
   }
