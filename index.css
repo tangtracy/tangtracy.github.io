@@ -693,7 +693,7 @@ img {
 
 .shot.t-big .shot-cap::before {
   content: "FEATURED";
-  display: inline-block;
+  display: table;
   margin-bottom: 8px;
   padding: 3px 6px 2px;
   font-family: var(--pixel);
@@ -701,6 +701,91 @@ img {
   letter-spacing: 0;
   color: #1a1000;
   background: #ffe14f;
+}
+
+/* Featured carousel */
+.carousel .slide {
+  position: absolute;
+  inset: 0;
+  display: block;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.7s ease;
+  text-decoration: none;
+}
+
+.carousel .slide.is-active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.car-btn {
+  position: absolute;
+  top: 50%;
+  z-index: 3;
+  width: 34px;
+  height: 34px;
+  margin-top: -17px;
+  padding: 0;
+  border: 2px solid var(--purple);
+  background: rgba(11, 6, 20, 0.75);
+  color: var(--purple-hi);
+  font-family: var(--pixel);
+  font-size: 0.6rem;
+  cursor: pointer;
+  opacity: 0;
+  transition: opacity 0.2s, background 0.15s, color 0.15s;
+}
+
+.car-prev {
+  left: 10px;
+}
+
+.car-next {
+  right: 10px;
+}
+
+.carousel:hover .car-btn,
+.car-btn:focus-visible {
+  opacity: 1;
+}
+
+.car-btn:hover,
+.car-btn:focus-visible {
+  background: var(--pink);
+  border-color: var(--pink);
+  color: var(--bg);
+  outline: none;
+}
+
+.car-dots {
+  position: absolute;
+  right: 14px;
+  bottom: 14px;
+  z-index: 3;
+  display: flex;
+  gap: 6px;
+}
+
+.car-dots button {
+  width: 10px;
+  height: 10px;
+  padding: 0;
+  border: 2px solid var(--purple-hi);
+  background: transparent;
+  cursor: pointer;
+}
+
+.car-dots button[aria-current="true"] {
+  background: var(--pink);
+  border-color: var(--pink);
+  box-shadow: 0 0 8px var(--pink);
+}
+
+@media (hover: none) {
+  .car-btn {
+    opacity: 1;
+  }
 }
 
 /* Toast */
@@ -881,5 +966,18 @@ body.rainbow .stars {
   .org-icon {
     width: 32px;
     height: 32px;
+  }
+
+  .tl-item:has(.org-icon) .tl-head {
+    align-items: flex-start;
+  }
+
+  .tl-item:has(.org-icon) .dates,
+  .tl-item:has(.org-icon) .team {
+    padding-left: 46px;
+  }
+
+  .tl-item:has(.org-icon)::before {
+    top: 12px;
   }
 }

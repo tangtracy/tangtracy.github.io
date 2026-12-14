@@ -161,9 +161,89 @@
     }
   }
 
+  /* ---------- Featured photo carousel ---------- */
+  function carousel() {
+    var root = document.querySelector(".carousel");
+    if (!root) return;
+    var slides = root.querySelectorAll(".slide");
+    var dots = root.querySelectorAll(".car-dots button");
+    var current = 0;
+    var timer = null;
+    var paused = false;
+
+    function show(i) {
+      current = (i + slides.length) % slides.length;
+      Array.prototype.forEach.call(slides, function (s, n) {
+        var on = n === current;
+        s.classList.toggle("is-active", on);
+        if (on) {
+          s.removeAttribute("aria-hidden");
+          s.removeAttribute("tabindex");
+        } else {
+          s.setAttribute("aria-hidden", "true");
+          s.setAttribute("tabindex", "-1");
+        }
+      });
+      Array.prototype.forEach.call(dots, function (d, n) {
+        if (n === current) d.setAttribute("aria-current", "true");
+        else d.removeAttribute("aria-current");
+      });
+    }
+
+    function start() {
+      if (reduceMotion) return;
+      stop();
+      timer = setInterval(function () {
+        if (!paused && !document.hidden) show(current + 1);
+      }, 5000);
+    }
+
+    function stop() {
+      if (timer) clearInterval(timer);
+      timer = null;
+    }
+
+    root.querySelector(".car-prev").addEventListener("click", function () {
+      show(current - 1);
+      start();
+    });
+    root.querySelector(".car-next").addEventListener("click", function () {
+      show(current + 1);
+      start();
+    });
+    Array.prototype.forEach.call(dots, function (d, n) {
+      d.addEventListener("click", function () {
+        show(n);
+        start();
+      });
+    });
+
+    root.addEventListener("mouseenter", function () { paused = true; });
+    root.addEventListener("mouseleave", function () { paused = false; });
+    root.addEventListener("focusin", function () { paused = true; });
+    root.addEventListener("focusout", function () { paused = false; });
+
+    var x0 = null;
+    root.addEventListener("touchstart", function (e) {
+      x0 = e.touches[0].clientX;
+    }, { passive: true });
+    root.addEventListener("touchend", function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0;
+      x0 = null;
+      if (Math.abs(dx) > 40) {
+        show(current + (dx < 0 ? 1 : -1));
+        start();
+      }
+    });
+
+    start();
+  }
+
   stars();
   xp();
   typewriter();
   reveal();
   konami();
+  carousel();
 })();
