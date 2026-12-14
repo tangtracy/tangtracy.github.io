@@ -803,13 +803,35 @@ body.rainbow .stars {
 
 /* Responsive */
 @media (max-width: 960px) {
+  /* Stack everything and move photography to the end, after skills */
+  main {
+    display: flex;
+    flex-direction: column;
+  }
+
   .split {
-    grid-template-columns: 1fr;
-    gap: 0;
+    display: contents;
+  }
+
+  .split-main,
+  .split-side {
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 24px;
   }
 
   .split-side {
-    order: -1;
+    order: 1;
+    padding-bottom: 24px;
+  }
+
+  #skills {
+    padding-bottom: 0;
+  }
+
+  #skills .skills {
+    padding-bottom: 0;
   }
 }
 
