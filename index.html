@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="theme-color" content="#0b0614" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tracy Tang · Machine Learning Engineer</title>
+    <meta
+      name="description"
+      content="Tracy Tang: machine learning engineer and wildlife photographer."
+    />
+    <meta property="og:title" content="Tracy Tang · Machine Learning Engineer" />
+    <meta property="og:image" content="https://tracy-tang.com/canadaHeadshot.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Orbitron:wght@500;700&display=swap"
+    />
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
+    <canvas id="stars" class="stars" aria-hidden="true"></canvas>
+
+    <header class="nav">
+      <div class="wrap nav-inner">
+        <a href="#top" class="nav-name">Tracy Tang</a>
+        <nav class="nav-links" aria-label="Sections">
+          <a href="#education">Education</a>
+          <a href="#work">Work</a>
+          <a href="#photography">Photography</a>
+          <a href="#skills">Skills</a>
+        </nav>
+      </div>
+      <div class="xp" aria-hidden="true">
+        <div class="xp-fill"></div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero wrap">
+        <div class="hero-text">
+          <p class="eyebrow" data-type>Machine Learning Engineer</p>
+          <h1><span class="glitch" data-text="Tracy Tang">Tracy Tang</span></h1>
+          <p class="lead">
+            I'm a machine learning engineer at Vanguard and an M.S. in
+            Artificial Intelligence student at UT Austin.
+          </p>
+          <div class="social">
+            <a href="https://www.linkedin.com/in/tracymtang/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 877.7142857142857 1024" aria-hidden="true"><path d="M135.429 808h132v-396.571h-132v396.571zM276 289.143c-0.571-38.857-28.571-68.571-73.714-68.571s-74.857 29.714-74.857 68.571c0 37.714 28.571 68.571 73.143 68.571h0.571c46.286 0 74.857-30.857 74.857-68.571zM610.286 808h132v-227.429c0-121.714-65.143-178.286-152-178.286-70.857 0-102.286 39.429-119.429 66.857h1.143v-57.714h-132s1.714 37.143 0 396.571v0h132v-221.714c0-11.429 0.571-23.429 4-32 9.714-23.429 31.429-48 68-48 47.429 0 66.286 36 66.286 89.714v212zM877.714 237.714v548.571c0 90.857-73.714 164.571-164.571 164.571h-548.571c-90.857 0-164.571-73.714-164.571-164.571v-548.571c0-90.857 73.714-164.571 164.571-164.571h548.571c90.857 0 164.571 73.714 164.571 164.571z"></path></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/tangtracy" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 1024 1024" aria-hidden="true"><path d="M341.333 777.515c-36.907 7.509-61.995 5.163-79.787-0.469-9.856-3.115-18.389-7.509-26.197-12.885-17.536-12.117-31.019-28.8-47.744-50.005-15.189-19.243-36.267-47.232-66.176-62.976-7.893-4.181-16.469-7.552-25.771-9.899-22.869-5.717-46.037 8.192-51.755 31.061s8.192 46.037 31.061 51.755l6.613 2.56c10.752 5.675 20.779 17.237 38.997 40.363 15.616 19.797 36.523 46.848 66.261 67.371 14.165 9.771 30.336 18.176 49.024 24.064 30.379 9.6 65.067 11.947 105.515 5.76l-0.043 74.453c0 23.552 19.115 42.667 42.667 42.667s42.667-19.115 42.667-42.667v-165.12c0-0.896-0.043-1.92-0.085-2.944-0.256-3.584-0.299-7.168-0.171-10.709 0.853-24.277 10.283-48.043 28.373-66.773 6.187-6.357 10.496-14.805 11.691-24.405 2.901-23.381-13.696-44.715-37.077-47.616-14.507-1.792-28.885-4.011-42.923-6.784-33.707-6.656-64.768-16.427-91.605-31.275-56.235-31.104-102.869-89.344-102.869-218.496-0.299-47.232 17.024-94.635 52.224-131.584 10.965-11.691 14.933-28.672 9.088-44.373-11.947-31.957-14.549-67.413-6.016-102.059 20.949 4.565 57.813 17.749 112.939 54.741 10.069 6.699 22.741 9.131 35.243 5.632 85.205-23.765 180.992-25.685 276.053 0.085 11.563 3.115 24.277 1.408 34.901-5.76 55.168-36.949 91.989-50.133 112.939-54.699 8.064 32.683 6.699 68.053-6.016 102.059-5.504 15.019-2.475 32.213 9.088 44.373 32.341 33.92 52.224 79.872 52.224 130.56 0 131.2-47.531 189.653-104.32 220.288-26.581 14.336-57.301 23.68-90.581 29.867-13.739 2.56-27.776 4.523-41.941 6.101-8.96 0.981-17.835 4.864-24.917 11.733-16.939 16.384-17.408 43.392-1.024 60.331 2.859 2.944 5.547 6.101 8.021 9.344 14.549 19.157 22.272 43.307 20.267 69.035 0 1.024-0.043 2.176-0.128 3.328v165.12c0 23.552 19.115 42.667 42.667 42.667s42.667-19.115 42.667-42.667v-161.792c2.219-29.184-2.389-57.301-12.459-82.859 33.152-7.296 66.688-18.219 98.005-35.115 88.875-47.957 149.163-138.325 149.163-295.381 0-64.128-22.016-123.179-58.837-169.856 15.147-57.387 9.643-116.309-12.501-167.808-5.205-12.075-15.317-20.565-27.093-24.064-15.232-4.523-73.899-13.184-186.581 58.112-96.981-23.083-194.432-21.717-283.563-0.085-112.597-71.211-171.221-62.549-186.453-58.027-12.629 3.755-22.229 12.8-27.093 24.107-23.637 55.125-26.624 114.005-12.459 167.765-39.68 50.261-59.179 110.976-58.837 171.392 0 154.539 59.264 244.181 146.816 292.651 32.085 17.749 66.56 29.227 100.565 36.992-7.893 19.968-12.245 41.003-12.971 62.165-0.213 6.016-0.128 12.032 0.213 18.048z"></path></svg>
+              GitHub
+            </a>
+            <a href="https://www.instagram.com/tracytangggg/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg viewBox="0 0 1024 1024" aria-hidden="true"><path d="M298.667 42.667c-70.699 0-134.741 28.715-181.035 74.965s-74.965 110.336-74.965 181.035v426.667c0 70.699 28.715 134.741 74.965 181.035s110.336 74.965 181.035 74.965h426.667c70.699 0 134.741-28.715 181.035-74.965s74.965-110.336 74.965-181.035v-426.667c0-70.699-28.715-134.741-74.965-181.035s-110.336-74.965-181.035-74.965zM298.667 128h426.667c47.147 0 89.728 19.072 120.661 50.005s50.005 73.515 50.005 120.661v426.667c0 47.147-19.072 89.728-50.005 120.661s-73.515 50.005-120.661 50.005h-426.667c-47.147 0-89.728-19.072-120.661-50.005s-50.005-73.515-50.005-120.661v-426.667c0-47.147 19.072-89.728 50.005-120.661s73.515-50.005 120.661-50.005zM724.864 478.848c-6.4-41.472-24.363-79.232-50.944-109.525-32.171-36.736-76.971-62.507-128.384-70.144-19.797-3.157-41.387-3.285-63.019-0.085-58.283 8.619-107.563 40.149-140.032 83.925s-48.341 100.139-39.68 158.379 40.149 107.563 83.925 140.032 100.139 48.341 158.379 39.68 107.563-40.149 140.032-83.925 48.341-100.139 39.68-158.379zM640.469 491.392c5.205 34.987-4.267 68.651-23.808 95.019s-49.067 45.184-84.011 50.347-68.651-4.267-95.019-23.808-45.184-49.067-50.347-84.011 4.267-68.651 23.808-95.019 49.067-45.184 84.011-50.347c13.355-1.963 26.24-1.792 37.12-0.085 31.573 4.693 58.283 20.053 77.568 42.069 16 18.261 26.88 41.088 30.72 65.835zM789.333 277.333c0-23.552-19.115-42.667-42.667-42.667s-42.667 19.115-42.667 42.667 19.115 42.667 42.667 42.667 42.667-19.115 42.667-42.667z"></path></svg>
+              Instagram
+            </a>
+          </div>
+        </div>
+        <img
+          class="hero-photo"
+          src="canadaHeadshot.jpg"
+          alt="Portrait of Tracy Tang"
+          width="1499"
+          height="1499"
+        />
+      </section>
+
+      <div class="split wrap">
+        <div class="split-main">
+        <section id="education" class="section">
+          <h2 class="section-title">Education</h2>
+          <ol class="timeline">
+            <li class="tl-item">
+              <div class="tl-head">
+                <h3><svg class="school-icon" viewBox="0 0 21 14" shape-rendering="crispEdges" role="img" aria-label="University of Texas longhorn"><rect x="0" y="1" width="1" height="1" fill="#0b0614"/><rect x="0" y="2" width="1" height="1" fill="#0b0614"/><rect x="1" y="0" width="1" height="1" fill="#0b0614"/><rect x="1" y="3" width="1" height="1" fill="#0b0614"/><rect x="2" y="1" width="1" height="1" fill="#0b0614"/><rect x="2" y="4" width="1" height="1" fill="#0b0614"/><rect x="3" y="2" width="1" height="1" fill="#0b0614"/><rect x="3" y="5" width="1" height="1" fill="#0b0614"/><rect x="4" y="3" width="1" height="1" fill="#0b0614"/><rect x="4" y="6" width="1" height="1" fill="#0b0614"/><rect x="5" y="3" width="1" height="1" fill="#0b0614"/><rect x="5" y="7" width="1" height="1" fill="#0b0614"/><rect x="5" y="8" width="1" height="1" fill="#0b0614"/><rect x="6" y="4" width="1" height="1" fill="#0b0614"/><rect x="6" y="9" width="1" height="1" fill="#0b0614"/><rect x="7" y="4" width="1" height="1" fill="#0b0614"/><rect x="7" y="10" width="1" height="1" fill="#0b0614"/><rect x="7" y="11" width="1" height="1" fill="#0b0614"/><rect x="8" y="4" width="1" height="1" fill="#0b0614"/><rect x="8" y="8" width="1" height="1" fill="#0b0614"/><rect x="8" y="12" width="1" height="1" fill="#0b0614"/><rect x="9" y="4" width="1" height="1" fill="#0b0614"/><rect x="9" y="13" width="1" height="1" fill="#0b0614"/><rect x="10" y="4" width="1" height="1" fill="#0b0614"/><rect x="10" y="13" width="1" height="1" fill="#0b0614"/><rect x="11" y="4" width="1" height="1" fill="#0b0614"/><rect x="11" y="13" width="1" height="1" fill="#0b0614"/><rect x="12" y="4" width="1" height="1" fill="#0b0614"/><rect x="12" y="8" width="1" height="1" fill="#0b0614"/><rect x="12" y="12" width="1" height="1" fill="#0b0614"/><rect x="13" y="4" width="1" height="1" fill="#0b0614"/><rect x="13" y="10" width="1" height="1" fill="#0b0614"/><rect x="13" y="11" width="1" height="1" fill="#0b0614"/><rect x="14" y="4" width="1" height="1" fill="#0b0614"/><rect x="14" y="9" width="1" height="1" fill="#0b0614"/><rect x="15" y="3" width="1" height="1" fill="#0b0614"/><rect x="15" y="7" width="1" height="1" fill="#0b0614"/><rect x="15" y="8" width="1" height="1" fill="#0b0614"/><rect x="16" y="3" width="1" height="1" fill="#0b0614"/><rect x="16" y="6" width="1" height="1" fill="#0b0614"/><rect x="17" y="2" width="1" height="1" fill="#0b0614"/><rect x="17" y="5" width="1" height="1" fill="#0b0614"/><rect x="18" y="1" width="1" height="1" fill="#0b0614"/><rect x="18" y="4" width="1" height="1" fill="#0b0614"/><rect x="19" y="0" width="1" height="1" fill="#0b0614"/><rect x="19" y="3" width="1" height="1" fill="#0b0614"/><rect x="20" y="1" width="1" height="1" fill="#0b0614"/><rect x="20" y="2" width="1" height="1" fill="#0b0614"/><rect x="1" y="1" width="1" height="1" fill="#BF5700"/><rect x="1" y="2" width="1" height="1" fill="#BF5700"/><rect x="2" y="2" width="1" height="1" fill="#BF5700"/><rect x="2" y="3" width="1" height="1" fill="#BF5700"/><rect x="3" y="3" width="1" height="1" fill="#BF5700"/><rect x="3" y="4" width="1" height="1" fill="#BF5700"/><rect x="4" y="4" width="1" height="1" fill="#BF5700"/><rect x="4" y="5" width="1" height="1" fill="#BF5700"/><rect x="5" y="4" width="1" height="1" fill="#BF5700"/><rect x="5" y="5" width="1" height="1" fill="#BF5700"/><rect x="5" y="6" width="1" height="1" fill="#BF5700"/><rect x="6" y="5" width="1" height="1" fill="#e07a2e"/><rect x="6" y="6" width="1" height="1" fill="#BF5700"/><rect x="6" y="7" width="1" height="1" fill="#BF5700"/><rect x="6" y="8" width="1" height="1" fill="#BF5700"/><rect x="7" y="5" width="1" height="1" fill="#BF5700"/><rect x="7" y="6" width="1" height="1" fill="#BF5700"/><rect x="7" y="7" width="1" height="1" fill="#BF5700"/><rect x="7" y="8" width="1" height="1" fill="#BF5700"/><rect x="7" y="9" width="1" height="1" fill="#BF5700"/><rect x="8" y="5" width="1" height="1" fill="#BF5700"/><rect x="8" y="6" width="1" height="1" fill="#BF5700"/><rect x="8" y="7" width="1" height="1" fill="#BF5700"/><rect x="8" y="9" width="1" height="1" fill="#BF5700"/><rect x="8" y="10" width="1" height="1" fill="#BF5700"/><rect x="8" y="11" width="1" height="1" fill="#BF5700"/><rect x="9" y="5" width="1" height="1" fill="#BF5700"/><rect x="9" y="6" width="1" height="1" fill="#BF5700"/><rect x="9" y="7" width="1" height="1" fill="#BF5700"/><rect x="9" y="8" width="1" height="1" fill="#BF5700"/><rect x="9" y="9" width="1" height="1" fill="#BF5700"/><rect x="9" y="10" width="1" height="1" fill="#BF5700"/><rect x="9" y="11" width="1" height="1" fill="#BF5700"/><rect x="9" y="12" width="1" height="1" fill="#BF5700"/><rect x="10" y="5" width="1" height="1" fill="#BF5700"/><rect x="10" y="6" width="1" height="1" fill="#BF5700"/><rect x="10" y="7" width="1" height="1" fill="#BF5700"/><rect x="10" y="8" width="1" height="1" fill="#BF5700"/><rect x="10" y="9" width="1" height="1" fill="#BF5700"/><rect x="10" y="10" width="1" height="1" fill="#BF5700"/><rect x="10" y="11" width="1" height="1" fill="#BF5700"/><rect x="10" y="12" width="1" height="1" fill="#BF5700"/><rect x="11" y="5" width="1" height="1" fill="#BF5700"/><rect x="11" y="6" width="1" height="1" fill="#BF5700"/><rect x="11" y="7" width="1" height="1" fill="#BF5700"/><rect x="11" y="8" width="1" height="1" fill="#BF5700"/><rect x="11" y="9" width="1" height="1" fill="#BF5700"/><rect x="11" y="10" width="1" height="1" fill="#BF5700"/><rect x="11" y="11" width="1" height="1" fill="#BF5700"/><rect x="11" y="12" width="1" height="1" fill="#BF5700"/><rect x="12" y="5" width="1" height="1" fill="#BF5700"/><rect x="12" y="6" width="1" height="1" fill="#BF5700"/><rect x="12" y="7" width="1" height="1" fill="#BF5700"/><rect x="12" y="9" width="1" height="1" fill="#BF5700"/><rect x="12" y="10" width="1" height="1" fill="#BF5700"/><rect x="12" y="11" width="1" height="1" fill="#BF5700"/><rect x="13" y="5" width="1" height="1" fill="#BF5700"/><rect x="13" y="6" width="1" height="1" fill="#BF5700"/><rect x="13" y="7" width="1" height="1" fill="#BF5700"/><rect x="13" y="8" width="1" height="1" fill="#BF5700"/><rect x="13" y="9" width="1" height="1" fill="#BF5700"/><rect x="14" y="5" width="1" height="1" fill="#e07a2e"/><rect x="14" y="6" width="1" height="1" fill="#BF5700"/><rect x="14" y="7" width="1" height="1" fill="#BF5700"/><rect x="14" y="8" width="1" height="1" fill="#BF5700"/><rect x="15" y="4" width="1" height="1" fill="#BF5700"/><rect x="15" y="5" width="1" height="1" fill="#BF5700"/><rect x="15" y="6" width="1" height="1" fill="#BF5700"/><rect x="16" y="4" width="1" height="1" fill="#BF5700"/><rect x="16" y="5" width="1" height="1" fill="#BF5700"/><rect x="17" y="3" width="1" height="1" fill="#BF5700"/><rect x="17" y="4" width="1" height="1" fill="#BF5700"/><rect x="18" y="2" width="1" height="1" fill="#BF5700"/><rect x="18" y="3" width="1" height="1" fill="#BF5700"/><rect x="19" y="1" width="1" height="1" fill="#BF5700"/><rect x="19" y="2" width="1" height="1" fill="#BF5700"/></svg>University of Texas at Austin</h3>
+                <span class="dates">Expected May 2027</span>
+              </div>
+              <p class="team">Master of Science, Artificial Intelligence</p>
+            </li>
+            <li class="tl-item">
+              <div class="tl-head">
+                <h3><svg class="school-icon" viewBox="0 0 13 14" shape-rendering="crispEdges" role="img" aria-label="University of Illinois block I"><rect x="0" y="1" width="1" height="1" fill="#13294B"/><rect x="0" y="2" width="1" height="1" fill="#13294B"/><rect x="0" y="3" width="1" height="1" fill="#13294B"/><rect x="0" y="10" width="1" height="1" fill="#13294B"/><rect x="0" y="11" width="1" height="1" fill="#13294B"/><rect x="0" y="12" width="1" height="1" fill="#13294B"/><rect x="1" y="0" width="1" height="1" fill="#13294B"/><rect x="1" y="4" width="1" height="1" fill="#13294B"/><rect x="1" y="9" width="1" height="1" fill="#13294B"/><rect x="1" y="13" width="1" height="1" fill="#13294B"/><rect x="2" y="0" width="1" height="1" fill="#13294B"/><rect x="2" y="4" width="1" height="1" fill="#13294B"/><rect x="2" y="9" width="1" height="1" fill="#13294B"/><rect x="2" y="13" width="1" height="1" fill="#13294B"/><rect x="3" y="0" width="1" height="1" fill="#13294B"/><rect x="3" y="4" width="1" height="1" fill="#13294B"/><rect x="3" y="5" width="1" height="1" fill="#13294B"/><rect x="3" y="6" width="1" height="1" fill="#13294B"/><rect x="3" y="7" width="1" height="1" fill="#13294B"/><rect x="3" y="8" width="1" height="1" fill="#13294B"/><rect x="3" y="9" width="1" height="1" fill="#13294B"/><rect x="3" y="13" width="1" height="1" fill="#13294B"/><rect x="4" y="0" width="1" height="1" fill="#13294B"/><rect x="4" y="13" width="1" height="1" fill="#13294B"/><rect x="5" y="0" width="1" height="1" fill="#13294B"/><rect x="5" y="13" width="1" height="1" fill="#13294B"/><rect x="6" y="0" width="1" height="1" fill="#13294B"/><rect x="6" y="13" width="1" height="1" fill="#13294B"/><rect x="7" y="0" width="1" height="1" fill="#13294B"/><rect x="7" y="13" width="1" height="1" fill="#13294B"/><rect x="8" y="0" width="1" height="1" fill="#13294B"/><rect x="8" y="13" width="1" height="1" fill="#13294B"/><rect x="9" y="0" width="1" height="1" fill="#13294B"/><rect x="9" y="4" width="1" height="1" fill="#13294B"/><rect x="9" y="5" width="1" height="1" fill="#13294B"/><rect x="9" y="6" width="1" height="1" fill="#13294B"/><rect x="9" y="7" width="1" height="1" fill="#13294B"/><rect x="9" y="8" width="1" height="1" fill="#13294B"/><rect x="9" y="9" width="1" height="1" fill="#13294B"/><rect x="9" y="13" width="1" height="1" fill="#13294B"/><rect x="10" y="0" width="1" height="1" fill="#13294B"/><rect x="10" y="4" width="1" height="1" fill="#13294B"/><rect x="10" y="9" width="1" height="1" fill="#13294B"/><rect x="10" y="13" width="1" height="1" fill="#13294B"/><rect x="11" y="0" width="1" height="1" fill="#13294B"/><rect x="11" y="4" width="1" height="1" fill="#13294B"/><rect x="11" y="9" width="1" height="1" fill="#13294B"/><rect x="11" y="13" width="1" height="1" fill="#13294B"/><rect x="12" y="1" width="1" height="1" fill="#13294B"/><rect x="12" y="2" width="1" height="1" fill="#13294B"/><rect x="12" y="3" width="1" height="1" fill="#13294B"/><rect x="12" y="10" width="1" height="1" fill="#13294B"/><rect x="12" y="11" width="1" height="1" fill="#13294B"/><rect x="12" y="12" width="1" height="1" fill="#13294B"/><rect x="1" y="1" width="1" height="1" fill="#E84A27"/><rect x="1" y="2" width="1" height="1" fill="#E84A27"/><rect x="1" y="3" width="1" height="1" fill="#E84A27"/><rect x="1" y="10" width="1" height="1" fill="#E84A27"/><rect x="1" y="11" width="1" height="1" fill="#E84A27"/><rect x="1" y="12" width="1" height="1" fill="#E84A27"/><rect x="2" y="1" width="1" height="1" fill="#E84A27"/><rect x="2" y="2" width="1" height="1" fill="#ff7a52"/><rect x="2" y="3" width="1" height="1" fill="#E84A27"/><rect x="2" y="10" width="1" height="1" fill="#E84A27"/><rect x="2" y="11" width="1" height="1" fill="#ff7a52"/><rect x="2" y="12" width="1" height="1" fill="#E84A27"/><rect x="3" y="1" width="1" height="1" fill="#E84A27"/><rect x="3" y="2" width="1" height="1" fill="#ff7a52"/><rect x="3" y="3" width="1" height="1" fill="#E84A27"/><rect x="3" y="10" width="1" height="1" fill="#E84A27"/><rect x="3" y="11" width="1" height="1" fill="#ff7a52"/><rect x="3" y="12" width="1" height="1" fill="#E84A27"/><rect x="4" y="1" width="1" height="1" fill="#E84A27"/><rect x="4" y="2" width="1" height="1" fill="#ff7a52"/><rect x="4" y="3" width="1" height="1" fill="#E84A27"/><rect x="4" y="4" width="1" height="1" fill="#E84A27"/><rect x="4" y="5" width="1" height="1" fill="#E84A27"/><rect x="4" y="6" width="1" height="1" fill="#E84A27"/><rect x="4" y="7" width="1" height="1" fill="#E84A27"/><rect x="4" y="8" width="1" height="1" fill="#E84A27"/><rect x="4" y="9" width="1" height="1" fill="#E84A27"/><rect x="4" y="10" width="1" height="1" fill="#E84A27"/><rect x="4" y="11" width="1" height="1" fill="#ff7a52"/><rect x="4" y="12" width="1" height="1" fill="#E84A27"/><rect x="5" y="1" width="1" height="1" fill="#E84A27"/><rect x="5" y="2" width="1" height="1" fill="#ff7a52"/><rect x="5" y="3" width="1" height="1" fill="#E84A27"/><rect x="5" y="4" width="1" height="1" fill="#ff7a52"/><rect x="5" y="5" width="1" height="1" fill="#ff7a52"/><rect x="5" y="6" width="1" height="1" fill="#ff7a52"/><rect x="5" y="7" width="1" height="1" fill="#ff7a52"/><rect x="5" y="8" width="1" height="1" fill="#ff7a52"/><rect x="5" y="9" width="1" height="1" fill="#ff7a52"/><rect x="5" y="10" width="1" height="1" fill="#E84A27"/><rect x="5" y="11" width="1" height="1" fill="#ff7a52"/><rect x="5" y="12" width="1" height="1" fill="#E84A27"/><rect x="6" y="1" width="1" height="1" fill="#E84A27"/><rect x="6" y="2" width="1" height="1" fill="#ff7a52"/><rect x="6" y="3" width="1" height="1" fill="#E84A27"/><rect x="6" y="4" width="1" height="1" fill="#E84A27"/><rect x="6" y="5" width="1" height="1" fill="#E84A27"/><rect x="6" y="6" width="1" height="1" fill="#E84A27"/><rect x="6" y="7" width="1" height="1" fill="#E84A27"/><rect x="6" y="8" width="1" height="1" fill="#E84A27"/><rect x="6" y="9" width="1" height="1" fill="#E84A27"/><rect x="6" y="10" width="1" height="1" fill="#E84A27"/><rect x="6" y="11" width="1" height="1" fill="#ff7a52"/><rect x="6" y="12" width="1" height="1" fill="#E84A27"/><rect x="7" y="1" width="1" height="1" fill="#E84A27"/><rect x="7" y="2" width="1" height="1" fill="#ff7a52"/><rect x="7" y="3" width="1" height="1" fill="#E84A27"/><rect x="7" y="4" width="1" height="1" fill="#E84A27"/><rect x="7" y="5" width="1" height="1" fill="#E84A27"/><rect x="7" y="6" width="1" height="1" fill="#E84A27"/><rect x="7" y="7" width="1" height="1" fill="#E84A27"/><rect x="7" y="8" width="1" height="1" fill="#E84A27"/><rect x="7" y="9" width="1" height="1" fill="#E84A27"/><rect x="7" y="10" width="1" height="1" fill="#E84A27"/><rect x="7" y="11" width="1" height="1" fill="#ff7a52"/><rect x="7" y="12" width="1" height="1" fill="#E84A27"/><rect x="8" y="1" width="1" height="1" fill="#E84A27"/><rect x="8" y="2" width="1" height="1" fill="#ff7a52"/><rect x="8" y="3" width="1" height="1" fill="#E84A27"/><rect x="8" y="4" width="1" height="1" fill="#E84A27"/><rect x="8" y="5" width="1" height="1" fill="#E84A27"/><rect x="8" y="6" width="1" height="1" fill="#E84A27"/><rect x="8" y="7" width="1" height="1" fill="#E84A27"/><rect x="8" y="8" width="1" height="1" fill="#E84A27"/><rect x="8" y="9" width="1" height="1" fill="#E84A27"/><rect x="8" y="10" width="1" height="1" fill="#E84A27"/><rect x="8" y="11" width="1" height="1" fill="#ff7a52"/><rect x="8" y="12" width="1" height="1" fill="#E84A27"/><rect x="9" y="1" width="1" height="1" fill="#E84A27"/><rect x="9" y="2" width="1" height="1" fill="#ff7a52"/><rect x="9" y="3" width="1" height="1" fill="#E84A27"/><rect x="9" y="10" width="1" height="1" fill="#E84A27"/><rect x="9" y="11" width="1" height="1" fill="#ff7a52"/><rect x="9" y="12" width="1" height="1" fill="#E84A27"/><rect x="10" y="1" width="1" height="1" fill="#E84A27"/><rect x="10" y="2" width="1" height="1" fill="#ff7a52"/><rect x="10" y="3" width="1" height="1" fill="#E84A27"/><rect x="10" y="10" width="1" height="1" fill="#E84A27"/><rect x="10" y="11" width="1" height="1" fill="#ff7a52"/><rect x="10" y="12" width="1" height="1" fill="#E84A27"/><rect x="11" y="1" width="1" height="1" fill="#E84A27"/><rect x="11" y="2" width="1" height="1" fill="#E84A27"/><rect x="11" y="3" width="1" height="1" fill="#E84A27"/><rect x="11" y="10" width="1" height="1" fill="#E84A27"/><rect x="11" y="11" width="1" height="1" fill="#E84A27"/><rect x="11" y="12" width="1" height="1" fill="#E84A27"/></svg>University of Illinois Urbana-Champaign</h3>
+                <span class="dates">Aug 2018 – May 2022</span>
+              </div>
+              <p class="team">Bachelor of Science, Computer Engineering</p>
+            </li>
+          </ol>
+        </section>
+
+        <section id="work" class="section">
+          <h2 class="section-title">Work</h2>
+          <ol class="timeline">
+            <li class="tl-item">
+              <div class="tl-head">
+                <h3>Vanguard</h3>
+                <span class="dates">Nov 2025 – Present</span>
+              </div>
+              <p class="team">Application Engineer III <span class="badge">Level up!</span></p>
+            </li>
+            <li class="tl-item">
+              <div class="tl-head">
+                <h3>Vanguard</h3>
+                <span class="dates">Aug 2024 – Nov 2025</span>
+              </div>
+              <p class="team">Application Engineer II <span class="badge">Level up!</span></p>
+            </li>
+            <li class="tl-item">
+              <div class="tl-head">
+                <h3>Vanguard</h3>
+                <span class="dates">Aug 2022 – Jul 2024</span>
+              </div>
+              <p class="team">Application Engineer I · Technology Leadership Program</p>
+            </li>
+            <li class="tl-item">
+              <div class="tl-head">
+                <h3>Collins Aerospace</h3>
+                <span class="dates">Jun 2021 – Aug 2021</span>
+              </div>
+              <p class="team">Software Engineering Intern</p>
+            </li>
+            <li class="tl-item">
+              <div class="tl-head">
+                <h3>Forcepoint</h3>
+                <span class="dates">Jun 2020 – Aug 2020</span>
+              </div>
+              <p class="team">Software Engineering Intern</p>
+            </li>
+          </ol>
+        </section>
+        </div>
+        <aside class="split-side" aria-label="Wildlife photography">
+        <section id="photography" class="section photo-section">
+          <div class="photo-head">
+            <div>
+              <h2 class="section-title">Wildlife Photography</h2>
+              <p class="photo-intro">
+                A few favorite shots from the field. The full collection lives
+                on SmugMug.
+              </p>
+            </div>
+            <a class="cta" href="https://tracytang.smugmug.com/" target="_blank" rel="noopener noreferrer">Enter gallery ▶</a>
+          </div>
+          <div class="shots">
+            <a class="shot t-big" href="https://tracytang.smugmug.com/Birds" target="_blank" rel="noopener noreferrer">
+              <img src="photos/burrowing-owl.jpg" alt="Burrowing owl standing in a grassy field" width="1024" height="683" loading="lazy" />
+              <span class="shot-cap"><span class="shot-cat">Birds</span>Burrowing Owl</span>
+            </a>
+            <a class="shot " href="https://tracytang.smugmug.com/Birds" target="_blank" rel="noopener noreferrer">
+              <img src="photos/red-winged-blackbird.jpg" alt="Red-winged blackbird singing with its beak open" width="1024" height="683" loading="lazy" />
+              <span class="shot-cap"><span class="shot-cat">Birds</span>Red-winged Blackbird</span>
+            </a>
+            <a class="shot " href="https://tracytang.smugmug.com/Fish-Reptiles-Amphibians-Arthropods" target="_blank" rel="noopener noreferrer">
+              <img src="photos/green-frog.jpg" alt="Green frog sitting among tall grass" width="1024" height="683" loading="lazy" />
+              <span class="shot-cap"><span class="shot-cat">Reptiles &amp; Amphibians</span>Green Frog</span>
+            </a>
+            <a class="shot " href="https://tracytang.smugmug.com/Insects-and-Arachnids" target="_blank" rel="noopener noreferrer">
+              <img src="photos/honey-bee.jpg" alt="Insect feeding on a purple flower" width="654" height="768" loading="lazy" />
+              <span class="shot-cap"><span class="shot-cat">Insects &amp; Arachnids</span>Pollinator</span>
+            </a>
+            <a class="shot " href="https://tracytang.smugmug.com/Mammals" target="_blank" rel="noopener noreferrer">
+              <img src="photos/raccoon.jpg" alt="Raccoon peeking out from a tree" width="559" height="768" loading="lazy" />
+              <span class="shot-cap"><span class="shot-cat">Mammals</span>Common Raccoon</span>
+            </a>
+            <a class="shot " href="https://tracytang.smugmug.com/Scenery" target="_blank" rel="noopener noreferrer">
+              <img src="photos/landscape.jpg" alt="Pelican flying past misty coastal trees" width="1024" height="683" loading="lazy" />
+              <span class="shot-cap"><span class="shot-cat">Landscapes</span>Scenery</span>
+            </a>
+          </div>
+        </section>
+        </aside>
+      </div>
+
+      <section id="skills" class="section wrap">
+        <h2 class="section-title">Skills</h2>
+        <dl class="skills">
+          <div>
+            <dt>Languages</dt>
+            <dd>Python, SQL, TypeScript</dd>
+          </div>
+          <div>
+            <dt>ML</dt>
+            <dd>PyTorch, TensorFlow, scikit-learn</dd>
+          </div>
+          <div>
+            <dt>Technologies</dt>
+            <dd>AWS, React, Flask, Angular, Node.js</dd>
+          </div>
+          <div>
+            <dt>Certifications</dt>
+            <dd>AWS Cloud Practitioner</dd>
+          </div>
+        </dl>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <span>© 2026 Tracy Tang · Thanks for playing</span>
+        <span>
+          <a href="https://www.linkedin.com/in/tracymtang/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          ·
+          <a href="https://github.com/tangtracy" target="_blank" rel="noopener noreferrer">GitHub</a>
+          ·
+          <a href="https://www.instagram.com/tracytangggg/" target="_blank" rel="noopener noreferrer">Instagram</a>
+        </span>
+      </div>
+      <p class="wrap cheat-hint" aria-hidden="true">↑ ↑ ↓ ↓ ← → ← → B A</p>
+    </footer>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="./index.js"></script>
+  </body>
+</html>
