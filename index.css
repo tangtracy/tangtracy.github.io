@@ -383,7 +383,7 @@ img {
 
 /* Footer */
 .footer {
-  margin-top: 48px;
+  margin-top: 0;
   border-top: 2px solid var(--purple);
   box-shadow: 0 0 16px rgba(180, 77, 255, 0.45);
   background: var(--bg-2);
@@ -408,6 +408,107 @@ img {
 .footer a:hover {
   color: var(--cyan);
   text-shadow: 0 0 8px var(--cyan);
+}
+
+/* Lava lamp, sitting on the footer line */
+.lamp-shelf {
+  display: flex;
+  justify-content: flex-end;
+  position: relative;
+  z-index: 1;
+  margin-bottom: -2px;
+}
+
+.goo-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+}
+
+.lava-lamp {
+  --lava: #ff4fd8;
+  --glow-c: rgba(255, 79, 216, 0.55);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 72px;
+  margin-right: 12px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  filter: drop-shadow(0 0 14px var(--glow-c));
+  transition: filter 0.6s;
+}
+
+.lava-lamp:focus-visible {
+  outline: 2px dashed var(--cyan);
+  outline-offset: 6px;
+}
+
+.lamp-cap {
+  width: 26px;
+  height: 16px;
+  background: linear-gradient(90deg, #3a2c55, #c9b8e8 45%, #3a2c55);
+  clip-path: polygon(18% 0, 82% 0, 100% 100%, 0 100%);
+}
+
+.lamp-glass {
+  position: relative;
+  width: 60px;
+  height: 116px;
+  overflow: hidden;
+  clip-path: polygon(30% 0, 70% 0, 100% 100%, 0 100%);
+  background:
+    radial-gradient(ellipse at 50% 100%, var(--glow-c), transparent 70%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.18) 35%, transparent 60%),
+    #1c0a33;
+  transition: background 0.6s;
+}
+
+.lamp-goo {
+  position: absolute;
+  inset: 0;
+  filter: url(#goo);
+}
+
+.lamp-goo i {
+  position: absolute;
+  left: var(--x);
+  bottom: var(--y);
+  width: var(--s);
+  height: var(--s);
+  border-radius: 50%;
+  background: var(--lava);
+  transition: background 0.6s;
+  animation: lava-rise var(--d) ease-in-out var(--delay) infinite alternate;
+}
+
+.lamp-goo i.pool {
+  left: -10px;
+  bottom: -14px;
+  width: 80px;
+  height: 26px;
+  animation: none;
+}
+
+.lamp-base {
+  width: 72px;
+  height: 44px;
+  background: linear-gradient(90deg, #3a2c55, #c9b8e8 40%, #5b4884 70%, #3a2c55);
+  clip-path: polygon(8% 0, 92% 0, 72% 42%, 100% 100%, 0 100%, 28% 42%);
+}
+
+@keyframes lava-rise {
+  0% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(calc(var(--rise) * 0.55)) scale(0.85, 1.2);
+  }
+  100% {
+    transform: translateY(var(--rise)) scale(1.1, 0.9);
+  }
 }
 
 /* Starfield */
@@ -909,6 +1010,10 @@ body.rainbow .stars {
   .split-side {
     order: 1;
     padding-bottom: 24px;
+  }
+
+  .lamp-shelf {
+    order: 2;
   }
 
   #skills {

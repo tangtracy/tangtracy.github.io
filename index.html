@@ -228,6 +228,29 @@
           </div>
         </dl>
       </section>
+
+      <div class="lamp-shelf wrap">
+        <button class="lava-lamp" type="button" aria-label="Lava lamp. Click to change its color.">
+          <span class="lamp-cap"></span>
+          <span class="lamp-glass">
+            <span class="lamp-goo">
+              <i style="--x:12px;--y:4px;--s:20px;--d:9s;--delay:-2s;--rise:-80px"></i>
+              <i style="--x:30px;--y:26px;--s:14px;--d:12s;--delay:-7s;--rise:-72px"></i>
+              <i style="--x:22px;--y:52px;--s:12px;--d:10s;--delay:-4s;--rise:-46px"></i>
+              <i style="--x:24px;--y:12px;--s:16px;--d:14s;--delay:-10s;--rise:-88px"></i>
+              <i style="--x:34px;--y:70px;--s:10px;--d:11s;--delay:-1s;--rise:-34px"></i>
+              <i class="pool"></i>
+            </span>
+          </span>
+          <span class="lamp-base"></span>
+        </button>
+        <svg class="goo-defs" width="0" height="0" aria-hidden="true" focusable="false">
+          <filter id="goo">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="4" />
+            <feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -8" />
+          </filter>
+        </svg>
+      </div>
     </main>
 
     <footer class="footer">

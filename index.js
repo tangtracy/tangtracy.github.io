@@ -240,10 +240,29 @@
     start();
   }
 
+  function lavaLamp() {
+    var lamp = document.querySelector(".lava-lamp");
+    if (!lamp) return;
+    var themes = [
+      ["#ff4fd8", "rgba(255, 79, 216, 0.55)"],
+      ["#4ff3ff", "rgba(79, 243, 255, 0.5)"],
+      ["#b44dff", "rgba(180, 77, 255, 0.6)"],
+      ["#ffb347", "rgba(255, 179, 71, 0.5)"],
+      ["#7dff6b", "rgba(125, 255, 107, 0.45)"],
+    ];
+    var i = 0;
+    lamp.addEventListener("click", function () {
+      i = (i + 1) % themes.length;
+      lamp.style.setProperty("--lava", themes[i][0]);
+      lamp.style.setProperty("--glow-c", themes[i][1]);
+    });
+  }
+
   stars();
   xp();
   typewriter();
   reveal();
   konami();
   carousel();
+  lavaLamp();
 })();
